@@ -1,0 +1,33 @@
+:root {
+    --teal-primary: #0d9488;
+    --teal-dark: #0f766e;
+    --mint-soft: #ccfbf1;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: #f8fafc;
+}
+
+.text-teal {
+    color: var(--teal-primary) !important;
+}
+
+.bg-mint {
+    background-color: var(--mint-soft) !important;
+}
+
+.btn-teal {
+    background-color: var(--teal-primary);
+    color: #ffffff;
+    border: none;
+}
+
+.btn-teal:hover {
+    background-color: var(--teal-dark);
+    color: #ffffff;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #f0fdfa 0%, #ffffff 100%);
+}
