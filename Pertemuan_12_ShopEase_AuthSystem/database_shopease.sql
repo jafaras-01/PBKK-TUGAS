@@ -1,0 +1,14 @@
+CREATE DATABASE IF NOT EXISTS db_shopease;
+USE db_shopease;
+
+CREATE TABLE users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nama VARCHAR(120) NOT NULL,
+    email VARCHAR(120) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL,
+    role ENUM('customer', 'admin', 'operator') NOT NULL DEFAULT 'customer',
+    telepon VARCHAR(20) DEFAULT NULL,
+    alamat TEXT DEFAULT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);
